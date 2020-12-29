@@ -2,6 +2,7 @@
 SPI communication data format.  
 It has an unsigned 8-bit size 4 array structure.  
 See the table below for details.  
+[c header file here](https://github.com/k-omura/Open-Digital-Synthesizer/blob/main/Inc/synthesizer_parameters.h)
 
 ## SPI data format
 | byte | content   | partition | 
