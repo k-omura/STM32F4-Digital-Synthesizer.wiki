@@ -1,6 +1,8 @@
 # SPI Data table
 SPI communication data format.  
 It has an unsigned 8-bit size 4 array structure.  
+There may be changes due to the addition of functions, so please check occasionally.  
+The policy is not to change the order of the currently determined parameters even when changing.  
 See the table below for details.  
 [c header file here](https://github.com/k-omura/Open-Digital-Synthesizer/blob/main/Inc/synthesizer_parameters.h)
 
