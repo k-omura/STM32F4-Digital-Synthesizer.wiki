@@ -1,5 +1,7 @@
 # Steps to edit this digital synthesizer project
 
+under construction
+
 1. open STM32CubeIDE  
 
 2. create project  
