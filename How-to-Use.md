@@ -8,4 +8,4 @@ For the control method, refer to the [SPI data table](https://github.com/k-omura
 
 ## 2. Connect LCD, your controller and audio amp. to STM32F407 board
 - Connection location
-![pin setting](https://github.com/k-omura/Open-Digital-Synthesizer/blob/main/image/pin_setting.png "pin setting")
+![pin setting](https://github.com/k-omura/Open-Digital-Synthesizer/blob/main/image/pin_setting2.png "pin setting")
